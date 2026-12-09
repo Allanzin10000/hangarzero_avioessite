@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Página de cadastro</title>
+</head>
+<body>
+    <header>
+        <h2>Hangar Zero</h2>
+    </header>
+    
+    <h1>Cadastro Produtos</h1>
+
+    <main>
+        <form>
+            <div>
+                <label for="codigo">Código do produto: </label>
+                <input type="text" id="codigo" readonly>
+                <br><br><br>
+
+                <label for="produto">Nome do produto: </label>
+                <input type="text" id="produto" required>
+                <br><br><br>
+
+                <label for="descricao">Descrição do produto: </label>
+                <textarea id="descricao" required></textarea>
+                <br><br><br>
+
+                <label for="preco">Preço do produto: </label>
+                <input type="number" id="preco" required>
+                <br><br><br>
+            </div>
+
+            <img id="foto" width="150" height="150" alt="Imagem do produto">
+
+
+            <label for="fotoDesc">Foto descrição: </label>
+            <input type="text" id="fotoDesc" maxlength="10" required>
+            <br><br><br>
+
+            <button type="submit" id="botaoCadastro">Cadastrar Produto</button>
+
+            <button type="reset" id="botaoCancelar">Cancelar</button>
+
+            <button type="button"
+    onclick="window.location.href='listagem.html'">
+    Ver produtos cadastrados
+</button>
+
+        </form>
+    </main>
+    <script src="script/script0.js"></script>
+</body>
+</html>
